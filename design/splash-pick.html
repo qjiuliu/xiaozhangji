@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>记账本 · 开机动画 · 两版对比</title>
+<style>
+  :root{
+    --page:#0e1117; --fg:#e8ecf4; --mute:#8b95a7; --edge:#232b39;
+    --sans:"Segoe UI Variable Text","Segoe UI",system-ui,"Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%}
+  body{
+    background:radial-gradient(1200px 600px at 20% -10%,#1c2536 0%,transparent 60%),
+      radial-gradient(900px 500px at 90% 108%,#1a2233 0%,transparent 62%),var(--page);
+    color:var(--fg);font-family:var(--sans);-webkit-font-smoothing:antialiased;
+    padding:34px 30px 50px;
+  }
+  header{max-width:1180px;margin:0 auto 26px}
+  h1{font-size:19px;margin:0 0 6px;font-weight:650;letter-spacing:.2px}
+  header p{margin:0;font-size:12.5px;color:var(--mute);line-height:1.65}
+  header b{color:#cbb9a4;font-weight:600}
+
+  .pair{display:flex;flex-wrap:wrap;gap:38px;justify-content:center;max-width:1180px;margin:0 auto}
+  figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px}
+  .frame{
+    width:400px;height:672px;overflow:hidden;position:relative;
+    border-radius:26px;background:#0b0e13;border:1px solid #1f2734;
+    box-shadow:0 34px 70px -34px #000;
+    transition:border-color 260ms,transform 300ms cubic-bezier(.22,.68,.24,1);
+  }
+  .frame:hover{border-color:#3c4a5f;transform:translateY(-3px)}
+  .frame iframe{
+    position:absolute;top:0;left:0;width:500px;height:840px;border:0;
+    transform:scale(.8);transform-origin:top left;
+  }
+  figcaption{text-align:left;width:400px}
+  figcaption b{font-size:13.5px;letter-spacing:.2px}
+  figcaption em{font-style:normal;font-size:10px;color:#cbb9a4;border:1px solid #3a2f26;background:#241d17;
+    padding:2px 7px;border-radius:9px;margin-left:8px;letter-spacing:.2px}
+  figcaption p{margin:5px 0 0;font-size:11.5px;color:var(--mute);line-height:1.6}
+  .open{font-size:11px;color:#8b95a7;margin-top:8px;display:inline-block;text-decoration:none;
+    border-bottom:1px dashed #3a4454;padding-bottom:1px}
+  .open:hover{color:#cbb9a4;border-color:#cbb9a4}
+
+  footer{max-width:1180px;margin:34px auto 0;font-size:11.5px;color:#6e7a8c;line-height:1.7;text-align:center}
+  footer b{color:#a9b4c4}
+</style>
+</head>
+<body>
+<header>
+  <h1>开机动画 · 两个方向（都是 1.5 秒，自动循环播放）</h1>
+  <p>左边：<b>招财猫</b>（品牌角色 + 情绪变化）。右边：<b>数字账本</b>（纯排版 + 金额滚动）。
+     点任意一台可以直接打开单版设计稿，里面有时间轴、七套主题、逐帧拖动。</p>
+</header>
+
+<div class="pair">
+  <figure>
+    <div class="frame"><iframe src="splash-demo2.html?shot=1" scrolling="no"></iframe></div>
+    <figcaption>
+      <b>① 招财猫</b><em>推荐</em>
+      <p>猫探头 → 金币砸头（眯眼 ＞＜）→ ¥ 亮起 → 眨眼 → 字标。有角色、有表情、和 App 图标（猫+金币）对得上。</p>
+      <a class="open" href="splash-demo2.html" target="_blank">打开单版设计稿 →</a>
+    </figcaption>
+  </figure>
+
+  <figure>
+    <div class="frame"><iframe src="splash-demo3.html?shot=1" scrolling="no"></iframe></div>
+    <figcaption>
+      <b>② 数字账本</b>
+      <p>金额从 0.00 滚到 3,120.50（老虎机式减速）→ 定格 → 划一条合计线 → 字标。更冷静，更贴"记账"这件事本身。</p>
+      <a class="open" href="splash-demo3.html" target="_blank">打开单版设计稿 →</a>
+    </figcaption>
+  </figure>
+</div>
+
+<footer>两版都能 1:1 落到安卓：<b>一个自绘 View + 一个 1500ms 的 ValueAnimator</b>，颜色全取 Theme 里的 primary / ink / canvas，不加资源、不改布局。</footer>
+</body>
+</html>

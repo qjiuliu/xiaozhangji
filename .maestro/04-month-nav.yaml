@@ -1,0 +1,14 @@
+appId: com.jizhang.app
+---
+# 月份导航：‹ › 切换月份后页面不崩、汇总区仍在
+- launchApp
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 15000
+- takeScreenshot: 04-month-before
+- tapOn: "‹"
+- takeScreenshot: 04-month-prev
+- assertVisible: "本月支出"
+- tapOn: "›"
+- takeScreenshot: 04-month-next
+- assertVisible: "本月支出"

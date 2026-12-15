@@ -1,0 +1,14 @@
+appId: com.jizhang.app
+---
+# 备份页：底部 tab「备份」→ 数据备份弹层 → 关闭
+- launchApp
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 15000
+- tapOn: "备份"
+- extendedWaitUntil:
+    visible: "数据备份 · 导入导出"
+    timeout: 5000
+- takeScreenshot: 08-backup
+- tapOn: "关闭"
+- assertVisible: "本月支出"

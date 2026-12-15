@@ -1,0 +1,54 @@
+appId: com.jizhang.app
+---
+# 回归 BUGFIXES 32 + 33：
+# 记一笔 → 消费时间 → 选日期 → 昨天 → 确定（弹层要能关、回到记一笔）
+# → 再开：消费时间 → 选日期 → 翻到 11 月 → 点 30 号 → 确定 → 时间行应为 11月30日
+- launchApp
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 15000
+- waitForAnimationToEnd
+- tapOn:
+    point: "975,2035"
+- extendedWaitUntil:
+    visible: "记一笔"
+    timeout: 3000
+- tapOn: "记一笔"
+- extendedWaitUntil:
+    visible: "保存"
+    timeout: 5000
+- tapOn: "消费时间"
+- extendedWaitUntil:
+    visible: "选日期"
+    timeout: 5000
+- takeScreenshot: 05-time-sheet
+- tapOn: "选日期"
+- extendedWaitUntil:
+    visible: "选择日期"
+    timeout: 5000
+- takeScreenshot: 05-date-sheet
+- tapOn: "昨天"
+- takeScreenshot: 05-after-yesterday
+- tapOn:
+    text: "确定"
+    optional: true
+- assertVisible: "保存"
+- takeScreenshot: 05-after-confirm
+- tapOn: "消费时间"
+- extendedWaitUntil:
+    visible: "选日期"
+    timeout: 5000
+- tapOn: "选日期"
+- extendedWaitUntil:
+    visible: "选择日期"
+    timeout: 5000
+# CalendarView 的月份箭头是内部 ImageView（无文本），用坐标点
+- tapOn:
+    point: "156,1505"
+- takeScreenshot: 05-date-nov
+- tapOn: "30"
+- tapOn:
+    text: "确定"
+    optional: true
+- assertVisible: "11月30日.*"
+- takeScreenshot: 05-date-picked

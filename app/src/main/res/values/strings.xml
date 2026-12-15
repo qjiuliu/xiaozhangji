@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小账记</string>
+
+    <!-- 顶部汇总 -->
+    <string name="month_balance">本月结余</string>
+    <string name="month_fmt">%1$d年%2$d月</string>
+    <string name="arrow_left">‹</string>
+    <string name="arrow_right">›</string>
+    <string name="today_line_fmt">今天支出 ¥%1$s · 共 %2$d 笔</string>
+    <string name="today_line_income_fmt">今天支出 ¥%1$s · 收入 ¥%2$s · 共 %3$d 笔</string>
+    <string name="month_line_fmt">共 %1$d 笔 · 日均 ¥%2$s</string>
+    <string name="pill_fmt">%1$s ¥%2$s</string>
+
+    <!-- 记一笔 -->
+    <string name="add_record">记一笔</string>
+    <string name="add_record_btn">＋　记一笔</string>
+    <string name="edit_record">编辑这笔</string>
+    <string name="type_expense">支出</string>
+    <string name="type_income">收入</string>
+    <string name="hint_amount">0.00</string>
+    <string name="hint_note">备注（可不填）</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="invalid_amount">请输入大于 0 的金额</string>
+    <string name="toast_saved">已保存 ✓</string>
+
+    <!-- 列表 -->
+    <string name="section_records">记录</string>
+    <string name="today">今天</string>
+    <string name="yesterday">昨天</string>
+    <string name="day_before">前天</string>
+    <string name="day_month_fmt">%1$d月%2$d日</string>
+    <string name="day_fmt">%1$d月%2$d日</string>
+    <string name="minus_amount_fmt">-¥%1$s</string>
+    <string name="plus_amount_fmt">+¥%1$s</string>
+    <string name="amount_fmt">¥%1$s</string>
+    <string name="time_fmt">%1$02d:%2$02d</string>
+    <string name="day_count_fmt">共 %1$d 笔</string>
+    <string name="day_count_income_fmt">共 %1$d 笔 · 收入 ¥%2$s</string>
+    <string name="empty_hint">这个月还没有记录\n点上面的按钮记第一笔</string>
+    <string name="empty_day">这一天没有记录</string>
+    <string name="empty_search">没有匹配的记录</string>
+
+    <!-- 工具 -->
+    <string name="pick_day">查某天</string>
+    <string name="filter_on_fmt">只看 %1$d月%2$d日</string>
+    <string name="search">搜索</string>
+    <string name="search_hint">搜备注 / 分类 / 金额</string>
+    <string name="search_on_fmt">搜索：%1$s</string>
+    <string name="stats">统计</string>
+    <string name="theme">主题</string>
+    <string name="theme_title">换个主题</string>
+    <string name="theme_same">已经在用这个主题了</string>
+    <string name="stats_title">分类统计</string>
+    <string name="stats_empty">本月还没有记录</string>
+    <string name="budget">预算</string>
+    <string name="budget_set_title">设置本月预算</string>
+    <string name="budget_hint">例如 5000</string>
+    <string name="budget_clear">清除</string>
+    <string name="budget_left_fmt">预算 ¥%1$s · 还剩 ¥%2$s</string>
+    <string name="budget_over_fmt">预算 ¥%1$s · 已超 ¥%2$s</string>
+    <string name="percent_fmt">%1$d%%</string>
+
+    <!-- 入账信息 -->
+    <string name="detail_title">入账信息</string>
+    <string name="detail_cat">分类</string>
+    <string name="detail_type">类型</string>
+    <string name="detail_note">备注</string>
+    <string name="detail_time">时间</string>
+    <string name="detail_image">图片</string>
+    <string name="detail_none">（没有填）</string>
+    <string name="detail_tap_image">点图片看大图</string>
+    <string name="edit">编辑</string>
+    <string name="delete_this">删除这笔</string>
+    <string name="delete_title">删除这条记录？</string>
+    <string name="delete_msg">删除后就找不回来了</string>
+    <string name="delete_ok">删除</string>
+    <string name="got_it">知道了</string>
+    <string name="toast_deleted">已删除</string>
+    <string name="time_full_fmt">%1$d年%2$d月%3$d日 %4$02d:%5$02d</string>
+
+    <!-- 图片 -->
+    <string name="add_image">＋ 加图片</string>
+    <string name="change_image">换一张</string>
+    <string name="remove_image">移除图片</string>
+    <string name="image_failed">图片读取失败，换一张试试</string>
+    <string name="image_processing">正在处理图片…</string>
+
+    <string-array name="cats">
+        <item>吃饭</item>
+        <item>交通</item>
+        <item>购物</item>
+        <item>其他</item>
+    </string-array>
+    <string-array name="cat_icons">
+        <item>🍚</item>
+        <item>🚌</item>
+        <item>🛍</item>
+        <item>📌</item>
+    </string-array>
+    <string-array name="cats_in">
+        <item>工资</item>
+        <item>兼职</item>
+        <item>红包</item>
+        <item>其他</item>
+    </string-array>
+    <string-array name="cat_icons_in">
+        <item>💼</item>
+        <item>🧾</item>
+        <item>🧧</item>
+        <item>📌</item>
+    </string-array>
+
+    <!-- 备份 / 导入 / 导出 -->
+    <string name="backup">备份</string>
+    <string name="backup_title">数据备份 · 导入导出</string>
+    <string name="backup_sub">记录只存在这台手机上（卸载时选「保留数据」就不会丢）。想更保险可定期导出备份，换手机也不丢。</string>
+    <string name="btn_export_zip">导出备份文件（.zip · 含图片）</string>
+    <string name="btn_export_csv">导出表格（.csv · Excel 可打开）</string>
+    <string name="btn_import">导入（备份 .zip 或 微信/支付宝账单 .csv）</string>
+    <string name="exporting">正在导出…</string>
+    <string name="export_done_fmt">已导出 %1$d 笔记录</string>
+    <string name="export_failed">导出失败，换个位置再试</string>
+    <string name="importing">正在解析…</string>
+    <string name="import_bill_done_fmt">识别到 %1$d 笔，新增 %2$d 笔（跳过重复/不计收支 %3$d 笔）</string>
+    <string name="import_none">没识别出记录：请选微信/支付宝导出的账单 CSV</string>
+    <string name="import_failed">文件读不了，换一个试试</string>
+    <string name="import_too_big">文件太大（超过 64MB），换一个试试</string>
+    <string name="restore_title">发现备份文件</string>
+    <string name="restore_msg_fmt">备份里有 %1$d 笔记录，本机现有 %2$d 笔。\n\n合并：保留现有数据，只补不重复的\n覆盖：清空本机数据后完全还原</string>
+    <string name="merge">合并</string>
+    <string name="overwrite">覆盖</string>
+    <string name="restore_done_fmt">备份已恢复：新增 %1$d 笔</string>
+    <string name="restore_failed">备份文件解析失败</string>
+    <string name="csv_head">日期,时间,类型,分类,金额,备注,图片</string>
+    <string name="note_sep"> · </string>
+
+    <!-- 账单导入：关键词 → 分类（顺序即优先级，命中第一个即止；支出 3 组 + 默认「其他」） -->
+    <string-array name="kw_cat0">
+        <item>餐</item><item>饭</item><item>食</item><item>外卖</item><item>奶茶</item>
+        <item>咖啡</item><item>水果</item><item>美团</item><item>饿了么</item><item>肯德基</item>
+        <item>麦当劳</item><item>食堂</item><item>烘焙</item><item>面包</item><item>烧烤</item><item>火锅</item>
+    </string-array>
+    <string-array name="kw_cat1">
+        <item>地铁</item><item>公交</item><item>打车</item><item>滴滴</item><item>出租</item>
+        <item>加油</item><item>石化</item><item>石油</item><item>停车</item><item>高铁</item>
+        <item>火车</item><item>机票</item><item>航空</item><item>单车</item><item>哈啰</item>
+        <item>青桔</item><item>交通</item><item>etc</item>
+    </string-array>
+    <string-array name="kw_cat2">
+        <item>超市</item><item>便利店</item><item>商城</item><item>商场</item><item>淘宝</item>
+        <item>天猫</item><item>拼多多</item><item>京东</item><item>沃尔玛</item><item>永辉</item>
+        <item>盒马</item><item>山姆</item><item>购物</item><item>服饰</item><item>优衣库</item>
+        <item>屈臣氏</item><item>名创</item><item>苏宁</item><item>小米</item>
+    </string-array>
+    <string-array name="kw_inc0">
+        <item>工资</item><item>薪</item><item>奖金</item><item>报销</item><item>公积金</item><item>社保</item>
+    </string-array>
+    <string-array name="kw_inc1">
+        <item>兼职</item><item>稿费</item><item>外快</item><item>佣金</item><item>提成</item>
+    </string-array>
+    <string-array name="kw_inc2">
+        <item>红包</item><item>转账</item><item>收款</item><item>转入</item><item>礼金</item>
+    </string-array>
+
+    <!-- 底部导航 -->
+    <string name="tab_agenda">日程</string>
+    <string name="tab_list">明细</string>
+    <string name="tab_stats">统计</string>
+    <string name="tab_backup">备份</string>
+    <string name="tab_me">我的</string>
+    <!-- 弹层 -->
+    <string name="sheet_add">记一笔</string>
+    <string name="sheet_stats">分类统计</string>
+    <string name="sheet_backup">备份与导入</string>
+    <string name="sheet_theme">换个主题</string>
+    <string name="sheet_date">选择日期</string>
+    <string name="sheet_detail">账单详情</string>
+    <string name="cat_label">分类</string>
+    <string name="date_label">日期</string>
+    <string name="note_label">备注</string>
+    <string name="keep_one">再记一笔</string>
+    <string name="done">完成</string>
+    <string name="act_edit">编辑</string>
+    <string name="act_copy">复制一笔</string>
+    <string name="act_delete">删除</string>
+    <string name="select">选择</string>
+    <string name="select_all">全选</string>
+    <string name="selected_n">已选 %1$d 笔</string>
+    <string name="del_batch_title">删除选中的 %1$d 笔记录？</string>
+    <string name="toast_deleted_n">已删除 %1$d 笔</string>
+    <string name="bg_title">背景</string>
+    <string name="bg_image">选一张图片</string>
+    <string name="bg_video">选一段视频</string>
+    <string name="bg_none">默认（主题底色）</string>
+    <string name="bg_dim">背景遮罩</string>
+    <string name="bg_current">当前使用中</string>
+    <string name="bg_setting">正在设置背景…</string>
+    <string name="backup_failed">备份失败</string>
+    <string name="backup_saved_downloads">已存到「下载」：%1$s</string>
+    <string name="month_expense">本月支出</string>
+    <string name="month_income">本月收入</string>
+    <string name="today_inc_only_fmt">今天收入 ¥%1$s · 共 %2$d 笔</string>
+    <string name="undo_import_fmt">已导入 %1$d 笔（识别结果）</string>
+    <string name="select_none">取消全选</string>
+    <!-- 每天自动备份到「下载」 -->
+    <string name="auto_bk_row">每天自动备份到「下载」</string>
+    <string name="auto_bk_last_fmt">上次 %1$s · %2$d 笔（每天只留一份，写新的会删掉旧的）</string>
+    <string name="auto_bk_none">还没备份过</string>
+    <string name="auto_bk_off">已关闭：只在手动导出时才写文件</string>
+    <string name="auto_bk_path">Download/小账记/自动备份.zip</string>
+    <string name="auto_bk_path_fmt">Download/小账记/%1$s</string>
+    <string name="backup_book_fmt">一个备份包含全部 %1$d 个账本，各账本记录仍各自分开</string>
+    <string name="auto_bk_now">立即备份一次</string>
+    <string name="auto_bk_now_desc">立刻写一份本周的包（全部账本，覆盖本周那份）</string>
+    <string name="auto_bk_done_fmt">已备份 %1$d 笔到「下载/小账记」</string>
+    <string name="auto_bk_fail">备份失败，稍后再试</string>
+    <string name="auto_bk_name">自动备份.zip</string>
+    <string name="restore_desc">如果你是卸载后重装的，手机「下载/小账记」里的自动备份可以直接读回来。</string>
+    <string name="restore_found_fmt">发现 %1$s 的备份：%2$d 笔记录 · %3$d 张图片</string>
+    <string name="restore_now">恢复这份备份</string>
+    <string name="restore_pick">选择备份文件</string>
+    <string name="restore_pick_desc">系统不允许自动读取别的应用留下的文件，点「%1$s」到「下载/小账记」里挑那个 自动备份.zip 即可。</string>
+    <string name="restore_later">以后再说</string>
+    <string name="restore_find_row">从「下载」找回自动备份</string>
+    <string name="about_beta">版本 0.1 · 数据只存本机</string>
+    <!-- 账本 -->
+    <string name="book_default">日常</string>
+    <string name="book_label">账本</string>
+    <string name="book_new">新建账本</string>
+    <string name="book_new_hint">给新账本起个名字，比如「店里」「旅行」</string>
+    <string name="book_name_label">账本名</string>
+    <string name="book_rename">重命名</string>
+    <string name="book_delete">删除账本</string>
+    <string name="book_delete_msg_fmt">「%1$s」里的 %2$d 笔记录会一起删掉，删了不能恢复。\n\n请输入账本名确认：</string>
+    <string name="book_delete_hint">输入账本名</string>
+    <string name="book_count_fmt">%1$d 笔</string>
+    <string name="book_current">当前账本</string>
+    <string name="book_name_empty">账本名不能为空</string>
+    <string name="book_name_dup">已经有同名账本了</string>
+    <string name="book_empty_hint">这个账本还没有记录</string>
+    <string name="book_name_mismatch">名字不对，没有删除</string>
+    <string name="book_icon_title">换图标</string>
+    <string name="book_icon_sub_fmt">给「%1$s」选个小图标</string>
+    <string name="book_icon_upload">自己上传一张</string>
+    <string name="book_icon_upload_hint">从相册选，自动裁成方形</string>
+    <string name="book_icon_reset">恢复默认图标</string>
+    <string name="book_icon_reset_hint">回到 📚</string>
+    <string name="book_icon_entry">换图标</string>
+    <string name="img_fail">图片读取失败，换一张试试</string>
+    <!-- 消费时间 -->
+    <string name="time_label">消费时间</string>
+    <string name="time_today">今天</string>
+    <string name="time_pick_date">选日期</string>
+    <string name="time_now">回到「现在」</string>
+    <string name="time_hour">时</string>
+    <string name="time_min">分</string>
+    <string name="time_note">上下滑动选时/分（松手自动吸附）；「选日期」改年月日，时分保留。</string>
+    <string name="ok_btn">确定</string>
+    <string name="time_today_fmt">今天 %1$s</string>
+    <string name="time_other_fmt">%1$d月%2$d日 %3$s</string>
+    <!-- 配图：拍照 / 相册 -->
+    <string name="img_pick_title">给这笔加图片</string>
+    <string name="img_camera">拍照</string>
+    <string name="img_camera_desc">打开相机拍一张，直接贴到这笔记录上</string>
+    <string name="img_album">从相册选</string>
+    <string name="img_album_desc">从相册或文件里挑一张已有的图</string>
+    <string name="img_camera_failed">打不开相机，换「从相册选」试试</string>
+    <string name="bk_export_all_fmt">包含全部账本：%1$s</string>
+    <string name="bk_export_cur_fmt">当前账本「%1$s」 · 带消费时间列</string>
+    <string name="recog_title">长截图识别</string>
+    <string name="recog_hint">选一张账单长截图（微信/支付宝账单列表都行），识别后勾选要导入的记录。</string>
+    <string name="recog_start">选截图开始识别</string>
+    <string name="recog_running">正在识别…</string>
+    <string name="recog_none">没有识别到可导入的账单，换张更清楚的截图试试。</string>
+    <string name="recog_found">识别到 %1$d 笔，已勾选 %2$d 笔</string>
+    <string name="recog_import">导入选中</string>
+    <string name="recog_result">识别结果</string>
+    <string name="recog_fallback">未识别商户</string>
+    <string name="recog_edit_hint">　长按可改名称/金额</string>
+    <string name="recog_edit_title">修改这一笔</string>
+    <string name="recog_edit_name">名称 / 备注</string>
+    <string name="recog_edit_amount">金额</string>
+    <string name="recog_edit_save">保存</string>
+    <string name="recog_edit_cancel">取消</string>
+    <string name="crash_title">上次异常退出了</string>
+    <string name="crash_msg">%1$s 崩溃前已自动备份 %2$d 笔（%3$s），数据没丢。\n要不要再导一份到「下载」？</string>
+    <string name="crash_export">导出到「下载」</string>
+    <string name="crash_got_it">知道了</string>
+    <string name="crash_backup_row">崩溃前的备份</string>
+    <string name="close_btn">关闭</string>
+    <string name="search_name_label">名称 / 备注 / 分类</string>
+    <string name="search_amount_label">金额</string>
+    <string name="search_hint_name">例如：超市、地铁、吃饭</string>
+    <string name="search_hint_amount">例如：&gt;50、10-50、=29.98</string>
+    <string name="search_amount_help">金额支持：&gt;50 大于、&lt;50 小于、10-50 区间、=29.98 指定</string>
+    <string name="search_clear">清除</string>
+    <string name="search_amount_chip">金额 %1$s</string>
+    <string name="rail_week_fmt">周%1$s · %2$d 月</string>
+    <string name="week_chars">日一二三四五六</string>
+    <string name="undo">撤销</string>
+    <string name="saved_toast">已保存</string>
+    <string name="empty_title">这个月还没有记录</string>
+    <string name="empty_cta">＋ 记第一笔</string>
+    <string name="day_quick_today">今天</string>
+    <string name="day_quick_yesterday">昨天</string>
+    <string name="day_quick_before">前天</string>
+    <string name="del_title">删除这笔记录？</string>
+    <string name="del_msg">删除后不能恢复，也不会进回收站。</string>
+    <string name="theme_note">只改颜色、圆角、字面与投影，记录不受影响。</string>
+    <string name="backup_note">记录只在手机上（卸载时选「保留数据」就不会丢）。定期导出，换手机也不丢。</string>
+    <string name="export_group">导出</string>
+    <string name="import_group">导入</string>
+    <string name="open_image">点一下看大图</string>
+    <string name="row_no">行</string>
+</resources>

@@ -1,0 +1,28 @@
+appId: com.jizhang.app
+---
+# 记一笔：FAB 菜单 → 记一笔 → 输入金额 → 保存 → 回到首页
+- launchApp
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 15000
+# 开机动画 1.5s 期间点击会被吞（SplashView 盖在上面），等它结束再点
+- waitForAnimationToEnd
+- takeScreenshot: 02-home
+- tapOn:
+    point: "975,2035"
+- assertVisible: "记一笔"
+- takeScreenshot: 02-fab-menu
+- tapOn: "记一笔"
+- extendedWaitUntil:
+    visible: "保存"
+    timeout: 5000
+- takeScreenshot: 02-sheet
+- tapOn: "0.00"
+- inputText: "12.34"
+- hideKeyboard
+- takeScreenshot: 02-filled
+- tapOn: "保存"
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 5000
+- takeScreenshot: 02-after-save

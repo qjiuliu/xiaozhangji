@@ -1,0 +1,27 @@
+appId: com.jizhang.app
+---
+# 主题：打开「换个主题」→ 切到夜灯 → 完成 → 再切回自然有机
+- launchApp
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 15000
+- tapOn: "主题"
+- extendedWaitUntil:
+    visible: "换个主题"
+    timeout: 5000
+- takeScreenshot: 06-theme-sheet
+- tapOn: "夜灯"
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 5000
+- takeScreenshot: 06-home-night
+- assertNotVisible: "换个主题"
+- tapOn: "主题"
+- extendedWaitUntil:
+    visible: "换个主题"
+    timeout: 5000
+- tapOn: "自然有机"
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 5000
+- takeScreenshot: 06-home-organic

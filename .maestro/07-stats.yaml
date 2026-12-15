@@ -1,0 +1,14 @@
+appId: com.jizhang.app
+---
+# 统计：打开分类统计 → 有内容 → 关闭
+- launchApp
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 15000
+- tapOn: "统计"
+- extendedWaitUntil:
+    visible: "分类统计"
+    timeout: 5000
+- takeScreenshot: 07-stats
+- tapOn: "关闭"
+- assertVisible: "本月支出"

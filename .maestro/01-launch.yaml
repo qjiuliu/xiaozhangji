@@ -1,0 +1,10 @@
+appId: com.jizhang.app
+---
+# 启动 → 开机动画结束后进入首页
+- launchApp
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 15000
+- takeScreenshot: 01-home
+- assertVisible: "记录"
+- assertVisible: "搜索"

@@ -1,0 +1,16 @@
+appId: com.jizhang.app
+---
+# 账本：点「📚 日常 ▾」→ 账本弹层 → 看到新建/重命名 → 关闭
+- launchApp
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 15000
+- waitForAnimationToEnd
+- tapOn: ".*日常.*"
+- extendedWaitUntil:
+    visible: "新建账本"
+    timeout: 5000
+- assertVisible: "重命名"
+- takeScreenshot: 11-ledger
+- tapOn: "✕"
+- assertVisible: "本月支出"

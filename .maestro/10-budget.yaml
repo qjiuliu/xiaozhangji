@@ -1,0 +1,15 @@
+appId: com.jizhang.app
+---
+# 预算：打开→看到标题→取消→回首页
+- launchApp
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 15000
+- waitForAnimationToEnd
+- tapOn: "预算"
+- extendedWaitUntil:
+    visible: "设置本月预算.*"
+    timeout: 5000
+- takeScreenshot: 10-budget
+- tapOn: "取消"
+- assertVisible: "本月支出"

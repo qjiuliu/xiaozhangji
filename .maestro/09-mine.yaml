@@ -1,0 +1,16 @@
+appId: com.jizhang.app
+---
+# 我的：底部 tab「我的」→ 设置弹层（主题 + 备份）→ 完成关闭
+- launchApp
+- extendedWaitUntil:
+    visible: "本月支出"
+    timeout: 15000
+- waitForAnimationToEnd
+- tapOn: "我的"
+- extendedWaitUntil:
+    visible: "换个主题"
+    timeout: 5000
+- assertVisible: "备份"
+- takeScreenshot: 09-mine
+- tapOn: "完成"
+- assertVisible: "本月支出"

@@ -1,0 +1,26 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+
+# 构建与运行日志
+*.log
+
+# 安装包产物
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 截图 / 测试输出（体积大，不入库）
+design/shots/
+.maestro/out/
+
+# 系统文件
+.DS_Store
+Thumbs.db

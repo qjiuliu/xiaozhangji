@@ -1,0 +1,56 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.jizhang.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.jizhang.app"
+        minSdk 26
+        targetSdk 34
+        versionCode 18
+        versionName "0.0.3"
+    }
+
+    defaultConfig {
+        ndk {
+            abiFilters 'arm64-v8a'            // 正式包只带 arm64（手机都是）；模拟器在 debug 里补 x86_64
+        }
+    }
+
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging false
+        }
+    }
+
+    androidResources {
+        // .onnx 模型本来就不压缩，告诉 AAPT 别压：首启拷贝模型更快
+        noCompress 'onnx'
+    }
+
+    buildTypes {
+        debug {
+            ndk {
+                abiFilters 'arm64-v8a', 'x86_64'   // 模拟器是 x86_64，测试用
+            }
+        }
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        encoding "UTF-8"
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // OCR 内核换成 PP-OCR（ONNX Runtime，离线、无需联网/密钥），换掉了原来 42MB 的 ML Kit
+    implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.20.0'
+}
