@@ -2,6 +2,9 @@
 
 > 给下一个会话 / 维护者看的。**先读这份，再动代码。**
 > 最后更新：2026-12-15 · v0.0.3（versionCode 18）
+> 远程仓库：Gitee https://gitee.com/n123_55_0/xiaozhangji · GitHub https://github.com/qjiuliu/xiaozhangji （均公开）
+> 推送：Gitee 用 `git push https://oauth2:<token>@gitee.com/n123_55_0/xiaozhangji.git main`；
+> GitHub 本机直连不通，走 `git -c http.extraHeader="Authorization: basic <base64(user:token)>" push https://ghfast.top/https://github.com/qjiuliu/xiaozhangji.git main`
 
 ## 当前状态（2026-12-15）
 
